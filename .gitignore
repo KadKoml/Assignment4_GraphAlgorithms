@@ -1,0 +1,9 @@
+# Maven target directory
+target/
+# IntelliJ IDEA files
+*.iml
+.idea/
+# VSCode files
+.vscode/
+# Compiled class files
+*.class

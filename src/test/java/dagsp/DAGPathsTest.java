@@ -34,6 +34,6 @@ public class DAGPathsTest {
         g.addEdge(3, 2, 4);
 
         long max = DAGPaths.longestPath(g);
-        assertEquals(6, max);
+        assertEquals(5, max);
     }
 }

@@ -7,7 +7,9 @@ This project implements three key graph algorithms within the context of "Smart 
 The program automatically generates datasets, processes them, and records metrics and timing results for analysis.
 
 structure: |
+```
 Assignment4_GraphAlgorithms/
+│
 ├── pom.xml
 ├── .gitignore
 ├── README.md
@@ -15,14 +17,16 @@ Assignment4_GraphAlgorithms/
 │
 ├── data/               # Auto-generated graph datasets (JSON)
 ├── results/            # Benchmark results (CSV)
+│
 └── src/
-└── main/java/graph/
-├── scc/        # Tarjan SCC
-├── topo/       # Kahn Topological Sort
-├── dagsp/      # DAG Shortest/Longest Paths
-├── io/         # JSON/CSV input-output
-└── util/       # Timer and graph generator
+    └── main/java/graph/
+        ├── scc/        # Tarjan SCC
+        ├── topo/       # Kahn Topological Sort
+        ├── dagsp/      # DAG Shortest/Longest Paths
+        ├── io/         # JSON/CSV input-output
+        └── util/       # Timer and graph generator
 
+```
 implementation_details:
 scc: |
 Tarjan’s Algorithm is used for detecting strongly connected components in directed graphs.

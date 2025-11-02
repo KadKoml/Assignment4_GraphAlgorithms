@@ -1,0 +1,10 @@
+Dataset,SCC_Count,Topo_Valid,Shortest_Source_1,Longest_Path_Length,Time_ns
+graph_large_1,49,true,-1,88,6617000
+graph_large_2,1,true,0,0,86500
+graph_large_3,36,true,-1,196,246500
+graph_medium_1,19,true,-1,22,100600
+graph_medium_2,1,true,0,0,45500
+graph_medium_3,14,true,-1,67,72400
+graph_small_1,9,true,-1,35,45400
+graph_small_2,1,true,0,0,24500
+graph_small_3,7,true,-1,30,77200
